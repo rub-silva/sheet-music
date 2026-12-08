@@ -46,8 +46,8 @@ U = \tweak Stem.direction #UP \etc
   right-margin = 1.26\cm
   % Obriga a partitura a caber em 2 páginas:
   page-count = #2
-  indent = 2.35\cm
-  short-indent = 2.2\cm
+  indent = 0\cm
+  short-indent = 0\cm
 }
 \layout {
   \context {
@@ -257,8 +257,6 @@ PartPOneVoiceTwo = {
 % The score definition
 \score {
   \new PianoStaff <<
-    \set PianoStaff.instrumentName = \markup \concat {  }
-    \set PianoStaff.shortInstrumentName = \markup \concat { "" }
     \context Staff = "1" <<
       \mergeDifferentlyDottedOn
       \mergeDifferentlyHeadedOn
@@ -276,5 +274,5 @@ PartPOneVoiceTwo = {
   >>
   \layout {}
   % To create MIDI output, uncomment the following line:
-  \midi { \tempo 4 = 100 }
+  \midi { \tempo 4 = 80 }
 }
