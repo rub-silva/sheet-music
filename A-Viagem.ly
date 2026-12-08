@@ -22,7 +22,7 @@ U = \tweak Stem.direction #UP \etc
 \header {
   title = \markup \normal-text \normalsize \fontsize #6.037 "A Viagem"
   composer = \markup \normal-text \normalsize \fontsize #0.037
-  "Roupa Nova Transcrição por Rubens Silva"
+  \right-column { "Roupa Nova" "Transcrição por Rubens Silva" }
   copyright = \markup \normal-text \normalsize \fontsize #-0.727
   "Rubens Silva 2026"
   "work-title" = "A Viagem"
