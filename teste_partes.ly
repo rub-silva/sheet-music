@@ -323,7 +323,7 @@ PartPTwoVoiceOne = \relative e' {
     \D b2. | % 4
     R1*3/4 | % 5
     R1*3/4 | % 6
-    \break r4 \U e,8 \D cis'8 [ \D e8 \D cis8 ] | % 7
+    \tag #'grade \break r4 \U e,8 \D cis'8 [ \D e8 \D cis8 ] | % 7
     \U a2. | % 8
     r4 \U a8 \D fis'8 [ \D fis8 \D fis8 ] | % 9
 
@@ -331,7 +331,7 @@ PartPTwoVoiceOne = \relative e' {
     \D d2. | % 10
     R1*3/4 | % 11
     R1*3/4 | % 12
-    r4 \D b8 \D e8 [ \D fis8 \D g8 ] \break | % 13
+    r4 \D b8 \D e8 [ \D fis8 \D g8 ] \tag #'grade \break | % 13
     \D fis8 [ \D e8 ^~ ] \D e2 | % 14
     r4 \U a,8 \D fis'8 [ \D a8 \D fis8 ] | % 15
     \D d2. | % 16
@@ -340,14 +340,14 @@ PartPTwoVoiceOne = \relative e' {
     r4 \D g8 \D g8 [ \D a8 \D b8 ] | % 19
 
     \barNumberCheck #20
-    \D a2. \break | % 20
+    \D a2. \tag #'grade \break | % 20
     r4 \D a8 \D a8 [ \D g8 \D fis8 ] | % 21
     \D fis8 \D e4 ^~ \D e4. | % 22
     r4 \D e8 \D e8 [ \D d8 \D b8 ] | % 23
     \D d2. }
   | % 24
   R1*3/4 | % 25
-  r8 \D cis16 [ \D b16 \D cis8 ] r8 \U b16 [ \U a16 \U b8 ] \break | % 26
+  r8 \D cis16 [ \D b16 \D cis8 ] r8 \U b16 [ \U a16 \U b8 ] \tag #'grade \break | % 26
   r8 \D d16 [ \D cis16 \D d8 ] r8 \D cis16 [ \D b16 \D cis8 ] | % 27
   r8 \D d16 [ \D cis16 \D d8 ] r8 \D cis16 [ \D b16 \D cis8 ] | % 28
   r8 \D e16 [ \D d16 \D e8 ] r8 \D d16 [ \D cis16 \D d8 ] | % 29
@@ -358,7 +358,7 @@ PartPTwoVoiceOne = \relative e' {
   \U a16 ) r16 \D cis!16 [ \D b16 \D cis8 ] r8 \U b16 [ \U a16 \U b8 ] | % 32
   r8 \D d16 [ \D cis16 \D d8 ] \D cis8 [ \D d8 \D e8 ] | % 33
   \D fis8 [ \D fis8 \D fis8 ] \D e8 [ \D e8 \D e8 ] | % 34
-  \D g8 [ \D g8 \D g8 ] \D fis8 [ \D g8 \D a8 ] \break | % 35
+  \D g8 [ \D g8 \D g8 ] \D fis8 [ \D g8 \D a8 ] \tag #'grade \break | % 35
   \D g8 [ \D g8 \D g8 ] \D fis8 [ \D fis8 \D fis8 ] | % 36
   \D a8 [ \D a8 \D a8 ] \D g4. | % 37
   \D fis4. \D e4. | % 38
@@ -368,22 +368,22 @@ PartPTwoVoiceOne = \relative e' {
   \D fis2. \bar "|."
   \pageBreak \set Score.currentBarNumber = #1 \time 3/4 \key
   d \major \U a,4. \D b8 \U a4 \U fis2. \U a4. \D b8 \U a4 \U fis2. \D e'2 \D e4
-  \D cis2. \D d2 \D d4 \U a2. \break \D b2 \D b4 \D d4. \D cis8 \D b4 \U a4. \D
+  \D cis2. \D d2 \D d4 \U a2. \tag #'grade \break \D b2 \D b4 \D d4. \D cis8 \D b4 \U a4. \D
   b8 \U a4 \U fis2. \D b2 \D b4 \D d4. \D cis8 \D b4 \U a4. \D b8 \U a4 \U fis2.
-  \break \D e'2 \D e4 \D g4. \D e8 \D cis4 \D d2. \D fis2. \D d4. \D d8 \D d4 \D
+  \tag #'grade \break \D e'2 \D e4 \D g4. \D e8 \D cis4 \D d2. \D fis2. \D d4. \D d8 \D d4 \D
   cis4. \D cis8 \D cis4 \D d2. ^~ \D d2. \bar "|."
   \pageBreak \set Score.currentBarNumber = #1 \time 2/4 \key a \major s4. \U e,16 [ \U e16 ] \U e8 [ \U cis'8 ]
   \U b8 [ \U a8 ] \U e4. \U e16 [ \U e16 ] \U e8 [ \U cis'8 ] \U b8 [ \U a8 ] \U
   fis4. \U fis16 [ \U fis16 ] \U fis8 [ \U d'8 ] \D cis8 [ \D b8 ] \U gis4. \D
-  e'8 \D fis8 [ \D e8 ] \D d8 [ \D b8 ] \D cis4. \U e,16 [ \U e16 ] \break \U e8
+  e'8 \D fis8 [ \D e8 ] \D d8 [ \D b8 ] \D cis4. \U e,16 [ \U e16 ] \tag #'grade \break \U e8
   [ \U cis'8 ] \U b8 [ \U a8 ] \U e4. \U e16 [ \U e16 ] \U e8 [ \U cis'8 ] \U b8
   [ \U a8 ] \U fis4. \U fis16 [ \U fis16 ] \U fis8 [ \U d'8 ] \D cis8 [ \D b8 ]
   \D e8 [ \D e8 ] \D e8 [ \D e8 ] \D fis8 [ \D e8 ] \D d8 [ \D b8 ] \U a4 \D e'4
   -. \bar "||"
-  \break \D cis8 [ \D cis8 ] \D cis4 \D cis8 [ \D cis8 ] \D cis4 \D cis8 [ \D e8
+  \tag #'grade \break \D cis8 [ \D cis8 ] \D cis4 \D cis8 [ \D cis8 ] \D cis4 \D cis8 [ \D e8
   ] \U a,8 [ \U b8 ] \D cis2 \D d8 [ \D d8 ] \D d8. [ \D d16 ] \D d8 [ \D cis8 ]
   \D cis8. [ \D cis16 ] \D cis8 [ \D b8 ] \D b8 [ \D cis8 ] \D b4 \D e4 -.
-  \break \D cis8 [ \D cis8 ] \D cis4 \D cis8 [ \D cis8 ] \D cis4 \D cis8 [ \D e8
+  \tag #'grade \break \D cis8 [ \D cis8 ] \D cis4 \D cis8 [ \D cis8 ] \D cis4 \D cis8 [ \D e8
   ] \U a,8 [ \U b8 ] \D cis2 \D d8 [ \D d8 ] \D d8. [ \D d16 ] \D d8 [ \D cis8 ]
   \D cis8. [ \D cis16 ] \D e8 [ \D e8 ] \D d8 [ \D b8 ] \U a2 \bar "|."
 }
@@ -396,7 +396,7 @@ PartPThreeVoiceOne = \relative b' {
     R1*3/4 | % 3
     R1*3/4 | % 4
     r4 \D b8 \D e8 [ \D fis8 \D g8 ] | % 5
-    \D fis8 \D e4 ^~ \D e4. \break | % 6
+    \D fis8 \D e4 ^~ \D e4. \tag #'grade \break | % 6
     r4 \D cis8 \D fis8 [ \D fis8 \D fis8 ] | % 7
     \D fis2. | % 8
     R1*3/4 | % 9
@@ -405,7 +405,7 @@ PartPThreeVoiceOne = \relative b' {
     R1*3/4 | % 10
     r4 \D g8 \D g8 [ \D a8 \D b8 ] | % 11
     \D a2. | % 12
-    r4 \D e8 \D e8 [ \D e8 \D e8 ] \break | % 13
+    r4 \D e8 \D e8 [ \D e8 \D e8 ] \tag #'grade \break | % 13
     \D e8 [ \D fis8 ^~ ] \U fis4. \D f16 ^( [ \D e16 ] | % 14
     \D d8 ) r8 \D fis!8 \D b8 [ \D b8 \D b8 ] | % 15
     \D b2. | % 16
@@ -414,14 +414,14 @@ PartPThreeVoiceOne = \relative b' {
     r4 \D c8 \D c8 [ \D b8 \D c8 ] | % 19
 
     \barNumberCheck #20
-    \D a4. \D c4. \break | % 20
+    \D a4. \D c4. \tag #'grade \break | % 20
     \D d8 [ \D c8 \D b8 ] \D b8 [ \D a8 \D g8 ] | % 21
     \D g8 \D a4 r8 \U a,8 [ \U b8 ] | % 22
     \D c4 \D c8 \D c8 [ \D b8 \D a8 ] | % 23
     \D b2. }
   | % 24
   R1*3/4 | % 25
-  \D d4. \D cis4. \break | % 26
+  \D d4. \D cis4. \tag #'grade \break | % 26
   \D e4. \D d4. | % 27
   \D e4. \D dis4. | % 28
   \D fis4. \D e4. | % 29
@@ -432,7 +432,7 @@ PartPThreeVoiceOne = \relative b' {
   \D d4. \D cis4. | % 32
   \D e4. \D d4. | % 33
   \D g4. \D fis4. | % 34
-  \D a4. \D g4. \break | % 35
+  \D a4. \D g4. \tag #'grade \break | % 35
   \D a4. \D gis4. | % 36
   \D b4. \D a4. | % 37
   \D g4. \D fis4. | % 38
@@ -440,67 +440,102 @@ PartPThreeVoiceOne = \relative b' {
 
   \barNumberCheck #40
   \D g2. \bar "|."
-  \pageBreak \time 3/4 \key
+  \pageBreak \set Score.currentBarNumber = #1 \time 3/4 \key
   g \major R1*3/4 | % 1
   R1*3/4 | % 2
   R1*3/4 | % 3
   R1*3/4 | % 4
-  \D fis2 \D fis4 \D d2. \D d2 \D d4 \D b2. \break r4 \D c4 \D c4 r4 \D c4 \D c4
+  \D fis2 \D fis4 \D d2. \D d2 \D d4 \D b2. \tag #'grade \break r4 \D c4 \D c4 r4 \D c4 \D c4
   \D b4. \D c8 \D b4 \U g4 \U a4 \D b4 r4 \D c4 \D c4 r4 \D c4 \D c4 \D b4. \D c8
-  \D b4 \U g2. \break \D fis'4 \D fis4 \D fis4 \D fis4 \D fis4 \D fis4 \D g4. \D
+  \D b4 \U g2. \tag #'grade \break \D fis'4 \D fis4 \D fis4 \D fis4 \D fis4 \D fis4 \D g4. \D
   b8 \D e,8 [ \D fis8 ] \D g2. \D g4. \D e8 \D b4 \D d4. \D c8 \U a4 \U g4. \D b8
   \D d4 \U g,2. \bar "|."
-  \pageBreak \time 2/4 \key d \major R1*1/2 | % 1
+  \pageBreak \set Score.currentBarNumber = #1 \time 2/4 \key d \major R1*1/2 | % 1
   R1*1/2 | % 2
   r8 \U a8 \U a4 R1*1/2 | % 4
   r8 \D b8 \D b4 R1*1/2 | % 6
   r8 \D cis8 \D cis8 [ \D cis8 ] \D d8 [ \D cis8 ] \U b8 [ \U a8 ] \D d8 [ \D d8
-  ] \D d8 r8 \break R1*1/2 | % 10
+  ] \D d8 r8 \tag #'grade \break R1*1/2 | % 10
   r8 \U a8 \U a4 R1*1/2 | % 12
   r8 \D b8 \D b4 R1*1/2 | % 14
   r8 \D cis8 \D cis8 [ \D cis8 ] \D d8 [ \D cis8 ] \U b8 [ \U a8 ] \D d4 \U a4
   -. \bar "||"
-  \break \D d8 [ \D d8 ] \D d4 \D d8 [ \D d8 ] \D d4 \D d8 [ \D d8 ] \D d8 [ \D
+  \tag #'grade \break \D d8 [ \D d8 ] \D d4 \D d8 [ \D d8 ] \D d4 \D d8 [ \D d8 ] \D d8 [ \D
   d8 ] \D d2 r8 \D e8 \D e8 [ \D e8 ] r8 \D d8 \D d8 [ \D d8 ] \D d8 [ \D cis8 ]
-  \D cis8 [ \D d8 ] \D cis4 \U a4 -. \break \D d8 [ \D d8 ] \D d4 \D d8 [ \D d8
+  \D cis8 [ \D d8 ] \D cis4 \U a4 -. \tag #'grade \break \D d8 [ \D d8 ] \D d4 \D d8 [ \D d8
   ] \D d4 \D d8 [ \D d8 ] \D d8 [ \D d8 ] \D d2 r8 \D e8 \D e8 [ \D e8 ] r8 \D d8
   \D d8 [ \D d8 ] \U a8 [ \U a8 ] \D b8 [ \D cis8 ] \D d8 [ \D a8 ] \D d4 \bar
   "|."
 }
 
 
-% The score definition
-\score {
-  <<
-    \context ChordNames = "PartPOneVoiceOneChords" {
-      \PartPOneVoiceOneChords
-    }
-    \new StaffGroup <<
-      \new Staff = "P2" <<
-        \set Staff.instrumentName = \markup \concat { "Saxofone alto" }
-        \context Staff <<
-          \override Staff.BarLine.allow-span-bar = ##f
-          \mergeDifferentlyDottedOn
-          \mergeDifferentlyHeadedOn
-          \context Voice = "PartPTwoVoiceOne" {
-            \PartPTwoVoiceOne
-          }
+% ============================================================
+%  GRADE (todos os instrumentos)  ->  arquivo "...-grade.pdf"
+% ============================================================
+\book {
+  \bookOutputSuffix "grade"
+  \score {
+    <<
+      \context ChordNames = "PartPOneVoiceOneChords" {
+        \PartPOneVoiceOneChords
+      }
+      \new StaffGroup <<
+        \new Staff = "P2" <<
+          \set Staff.instrumentName = \markup \concat { "Saxofone alto" }
+          \context Staff <<
+            \override Staff.BarLine.allow-span-bar = ##f
+            \mergeDifferentlyDottedOn
+            \mergeDifferentlyHeadedOn
+            \context Voice = "PartPTwoVoiceOne" {
+              \PartPTwoVoiceOne
+            }
+          >>
         >>
-      >>
-      \new Staff = "P3" <<
-        \set Staff.instrumentName = \markup \concat { "Saxofone tenor" }
-        \context Staff <<
-          \override Staff.BarLine.allow-span-bar = ##f
-          \mergeDifferentlyDottedOn
-          \mergeDifferentlyHeadedOn
-          \context Voice = "PartPThreeVoiceOne" {
-            \PartPThreeVoiceOne
-          }
+        \new Staff = "P3" <<
+          \set Staff.instrumentName = \markup \concat { "Saxofone tenor" }
+          \context Staff <<
+            \override Staff.BarLine.allow-span-bar = ##f
+            \mergeDifferentlyDottedOn
+            \mergeDifferentlyHeadedOn
+            \context Voice = "PartPThreeVoiceOne" {
+              \PartPThreeVoiceOne
+            }
+          >>
         >>
       >>
     >>
-  >>
-  \layout {}
-  % To create MIDI output, uncomment the following line:
-  % \midi { \tempo 4 = 100 }
+    \layout {}
+  }
+}
+
+% ============================================================
+%  PARTE DO SAXOFONE ALTO  ->  arquivo "...-sax-alto.pdf"
+% ============================================================
+\book {
+  \bookOutputSuffix "sax-alto"
+  \header { instrument = "Saxofone alto" }
+  \paper { indent = 0\cm }
+  \score {
+    \new Staff {
+      \compressMMRests
+      \removeWithTag #'grade \PartPTwoVoiceOne
+    }
+    \layout {}
+  }
+}
+
+% ============================================================
+%  PARTE DO SAXOFONE TENOR  ->  arquivo "...-sax-tenor.pdf"
+% ============================================================
+\book {
+  \bookOutputSuffix "sax-tenor"
+  \header { instrument = "Saxofone tenor" }
+  \paper { indent = 0\cm }
+  \score {
+    \new Staff {
+      \compressMMRests
+      \removeWithTag #'grade \PartPThreeVoiceOne
+    }
+    \layout {}
+  }
 }
