@@ -165,12 +165,12 @@ PartPOneVoiceOne = \relative e'' {
   \U <c es f bes>4 \U <c es f bes>4 \U <c es f a>4 \U <c es f a>4 | % 51
   \U <c d a'>4 \U <c d a'>4 \U <bes d g>4 \U <bes d g>4 | % 52
   \U <es f bes>4 \U <es f bes>4 \U <es f a>2 | % 53
-  \mark \markup \square \fontsize #5.242 \bold H
-  \D f'2 -\markup "rit." \D bes,4. \D c16 [ \D d16 ] | % 54
+   \mark \markup \square \fontsize #5.242 \bold H
+  \override TextSpanner.bound-details.left.text = \markup \italic "rall. "
+  \D f'2 \startTextSpan \D bes,4. \D c16 [ \D d16 ] | % 54
   \D es2 \U a,2 | % 55
   \U <c, d f>8 [ \U bes8 \U <c d f>8 \U bes8 ] \U <c d f>8 [ \U bes8 \U <c d f>8 \U bes8 ] | % 56
-  \U <c d f>8 [ \U bes8 \U <c d f>8 \U bes8 ] \U <c d f>2 \fermata \bar "|."
-}
+  \U <c d f>8 [ \U bes8 \U <c d f>8 \U bes8 ] \stopTextSpan \U <c d f>2 \fermata \bar "|."}
 
 PartPOneVoiceTwo = {
   % Escrita em altura ABSOLUTA (sem \relative), para ficar mais fácil de conferir
