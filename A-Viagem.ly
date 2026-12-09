@@ -36,7 +36,7 @@ U = \tweak Stem.direction #UP \etc
   "id: encoder" = "Rubão"
   "id: encoding-description" = "Sibelius / MusicXML 3.0"
 }
-#(set-global-staff-size 19.916929133858268)
+#(set-global-staff-size 21)   % tamanho da pauta/notas (era 19.9)
 \paper {
   paper-width = 21.0\cm
   paper-height = 29.7\cm
@@ -46,7 +46,7 @@ U = \tweak Stem.direction #UP \etc
   right-margin = 1.26\cm
   % Obriga a partitura a caber em 2 páginas:
   page-count = #2
-  indent = 0\cm
+  indent = 1.5\cm   % recuo de "parágrafo" só no 1º sistema
   short-indent = 0\cm
 }
 \layout {
