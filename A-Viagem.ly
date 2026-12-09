@@ -121,8 +121,7 @@ PartPOneVoiceOne = \relative e'' {
   \barNumberCheck #30
   \U <b cis e>8 [ \U a8 \U <b cis e>8 \U a8 ] \U <b cis e>8 [ \U a8 \U <b cis e>8
   \U a8 ] | % 30
-  \U <b cis e>8 [ \U a8 \U <b cis e>8 \U a8 ] \U <b cis e>8 [ \U a8 \U <b cis e>8
-  \U a8 ] | % 31
+  \U <b cis e>8 [ \U a8 \U <b cis e>8 \U a8 ] \U <b cis e>2 | % 31
   \mark \markup \square \fontsize #5.242 \bold D \U a'8 [ \U a,8 \U cis8 \U fis8
   ] \U a8 [ \U fis8 \U cis8 \U a8 ] | % 32
   \U gis'8 [ \U gis,8 \U cis8 \U gis'8 ] \D <gis cis>8 [ \D cis,8 \D b'8 \D a8 ]
